@@ -1,0 +1,5 @@
+Third-party license notices found in the supplied material should be
+kept with any corresponding third-party components actually distributed.
+
+This generated starter package does not claim to reproduce the original
+missing source files from the supplied license/notice document.
